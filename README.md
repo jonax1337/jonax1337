@@ -1,7 +1,7 @@
 ```console
 $ whoami
-Jonas Laux, dev & sysadmin in Berlin
-Fachinformatiker für Systemintegration, self-employed at LAUX DIGITAL
+Jonas Laux, Berlin
+Fachinformatiker für Systemintegration
 
 $ cat stack
 TypeScript  React  Next.js  Tauri  Rust  Java
