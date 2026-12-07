@@ -7,10 +7,7 @@ $ cat stack
 TypeScript  React  Next.js  Tauri  Rust  Java
 
 $ ls ~/projects
-ai-tooling/  desktop-apps/  minecraft/  fs25-mods/
-
-$ ping play.cubyx.network
-64 bytes from play.cubyx.network: come say hi
+ai-tooling/  desktop-apps/  minecraft/
 ```
 
 <picture>
