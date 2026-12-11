@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="816" height="166" viewBox="0 0 816 166" role="img" aria-label="recent">
+  <style>text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }</style>
+  <rect x="0.5" y="0.5" width="815" height="165" rx="10" fill="#0d1117" stroke="#3d444d"/>
+  <text x="24" y="38" style='font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="15" font-weight="600" fill="#9198a1">~/<tspan fill="#f0f6fc">recent</tspan></text>
+  <circle cx="29" cy="66" r="5" fill="#3178c6"/>
+  <text x="42" y="70" font-size="13" font-weight="600" fill="#f0f6fc">Zettel <tspan font-weight="400" fill="#9198a1">Offline-first ZUGFeRD/Factur-X invoice generator for German freelancers and Kleinunterne…</tspan></text>
+  <text x="792" y="70" font-size="13" text-anchor="end" fill="#9198a1">today</text>
+  <circle cx="29" cy="90" r="5" fill="#3178c6"/>
+  <text x="42" y="94" font-size="13" font-weight="600" fill="#f0f6fc">Servio-ITSM <tspan font-weight="400" fill="#9198a1">Open-source ITSM platform: tickets, problems, changes, CMDB and a self-service port…</tspan></text>
+  <text x="792" y="94" font-size="13" text-anchor="end" fill="#9198a1">today</text>
+  <circle cx="29" cy="114" r="5" fill="#3178c6"/>
+  <text x="42" y="118" font-size="13" font-weight="600" fill="#f0f6fc">winget-updater <tspan font-weight="400" fill="#9198a1">Keep your Windows software up to date across winget, Scoop, Chocolatey, npm and…</tspan></text>
+  <text x="792" y="118" font-size="13" text-anchor="end" fill="#9198a1">today</text>
+  <circle cx="29" cy="138" r="5" fill="#e34c26"/>
+  <text x="42" y="142" font-size="13" font-weight="600" fill="#f0f6fc">ux-laws-skill <tspan font-weight="400" fill="#9198a1">The laws of UX as decisions for coding agents. Agent Skill with a browser audit t…</tspan></text>
+  <text x="792" y="142" font-size="13" text-anchor="end" fill="#9198a1">12 days ago</text>
+</svg>
